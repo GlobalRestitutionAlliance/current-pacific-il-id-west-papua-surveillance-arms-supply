@@ -1,8 +1,8 @@
-# current-pacific-il-id-west-papua-surveillance-arms-supply
+# moana-melanesia-il-id-west-papua-surveillance-arms-supply-master-litigation
 
 **Track:** `Current` (Track B) - **Continent:** `pacific` - **Offending nation:** `IL` - **Location:** `ID-West-Papua` (West Papua theater; PNG-theater items explicitly labeled) - **Event:** Israeli defense hardware & spyware exports reaching Indonesian forces in West Papua + Israel-PNG diplomatic footprint
 
-This repository is a **GRA Track-B per-nation foundation repo**, created 2026-12-18 by the owner-directed split of `current-pacific-us-id-west-papua-december-2026-unrest` (whose offending nation is `US` / Freeport-McMoRan as main culprit). Naming contract v1: see `GlobalRestitutionAlliance/ops-meta-repo-registry`.
+This repository is a **GRA Track-B per-nation foundation repo**, created 2026-12-18 by the owner-directed split of `moana-melanesia-us-id-west-papua-december-2026-unrest-master-litigation` (whose offending nation is `US` / Freeport-McMoRan as main culprit). Naming contract v1: see `GlobalRestitutionAlliance/ops-meta-repo-registry`.
 
 ## Scope
 

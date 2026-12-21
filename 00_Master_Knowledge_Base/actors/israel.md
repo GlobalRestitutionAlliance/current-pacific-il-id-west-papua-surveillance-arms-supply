@@ -1,6 +1,6 @@
 # Actor Register — Israel (Defense Contractors, Spyware Networks & Diplomacy)
 
-> **Repo split provenance (owner directive 2026-12-18):** migrated from `current-pacific-us-id-west-papua-december-2026-unrest` into this repo (`current-pacific-il-id-west-papua-surveillance-arms-supply`). Claim IDs IL-01..13 are **stable** - never reused or renumbered; the US repo's `claim_register.md` keeps pointer rows. PNG-theater items (IL-11..13) keep their PNG labels.
+> **Repo split provenance (owner directive 2026-12-18):** migrated from `moana-melanesia-us-id-west-papua-december-2026-unrest-master-litigation` into this repo (`moana-melanesia-il-id-west-papua-surveillance-arms-supply-master-litigation`). Claim IDs IL-01..13 are **stable** - never reused or renumbered; the US repo's `claim_register.md` keeps pointer rows. PNG-theater items (IL-11..13) keep their PNG labels.
 
 **Context:** Indonesia and Israel have **no formal diplomatic relations**; Israeli defense
 and surveillance technology reaches Indonesian forces through subsidiaries, third-party
